@@ -183,7 +183,7 @@ This project demonstrates practical experience in:
 
 Aspiring Data Analyst | Business Intelligence Enthusiast
 
-- GitHub: 
+- GitHub: (https://github.com/vrushalibedarkar/Power-BI-Portfolio.git)
 - LinkedIn: (https://www.linkedin.com/in/vrushali-bedarkar-438a07197/)
 
 ---
