@@ -179,12 +179,12 @@ This project demonstrates practical experience in:
 
 ## 👨‍💻 Author
 
-**[Your Name]**
+**[Vrushali Bedarkar]**
 
 Aspiring Data Analyst | Business Intelligence Enthusiast
 
-- GitHub: [Your GitHub Profile](https://github.com/)
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/)
+- GitHub: 
+- LinkedIn: (https://www.linkedin.com/in/vrushali-bedarkar-438a07197/)
 
 ---
 
