@@ -14,7 +14,7 @@ It enables business stakeholders to evaluate sales across different time periods
 
 ## 🖥️ Dashboard Preview
 
-![Power-BI-Portfolio](Screenshots\dashboard-overview.png)
+![Sales-Performance-Dashboard](Screenshots\dashboard-overview.png)
 
 ## 🎯 Project Objectives
 
